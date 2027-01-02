@@ -1,0 +1,10 @@
+name="Emu"
+age="22"
+department="cse"
+cgpa=3.87
+is_student=True
+print(age)
+print(name)
+print(department)
+print(type(cgpa))
+print(type(is_student))
